@@ -1,0 +1,49 @@
+
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+###> phpunit/phpunit ###
+/phpunit.xml
+/.phpunit.cache/
+###< phpunit/phpunit ###
+
+###> symfony/asset-mapper ###
+/public/assets/
+/assets/vendor/
+###< symfony/asset-mapper ###
+
+###> lexik/jwt-authentication-bundle ###
+/config/jwt/*.pem
+###< lexik/jwt-authentication-bundle ###
+###> symfony/framework-bundle ###
+
+/.env.test.local
+
+/public/build/
+/config/secrets/dev/dev.decrypt.private.php
+###< symfony/framework-bundle ###
+
+###> symfony/phpunit-bridge ###
+/.phpunit.result.cache
+###< symfony/phpunit-bridge ###
+
+###> phpstorm ###
+.idea/
+*.swp
+###< phpstorm ###
+
+###> docker ###
+/docker/db_data/
+###< docker ###
+
+#
+.DS_Store
+Covers/
+node_modules/
